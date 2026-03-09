@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VaccineApp</string>
+    <string name="language_title">Chọn ngôn ngữ</string>
+    <string name="lang_vietnamese">Tiếng Việt</string>
+    <string name="lang_english">Tiếng Anh</string>
+
+
+    <!-- Các chuỗi phổ biến trong form -->
+    <string name="change_language">🌐 Ngôn ngữ</string>
+    <string name="login_title">Đăng nhập VaccineApp</string>
+    <string name="username_hint">Tên đăng nhập</string>
+    <string name="password_hint">Mật khẩu</string>
+    <string name="login_button">Đăng nhập</string>
+    <string name="register_prompt">Chưa có tài khoản? Đăng ký</string>
+    <string name="logo_description">Logo Health Camp</string>
+
+    <!--Dang ky citizen-->
+    <string name="register">Đăng ký Citizen</string>
+    <string name="login_name">Tên đăng nhập</string>
+    <string name="full_name">Họ và tên</string>
+    <string name="enter">Đăng ký</string>
+
+    <!--Admin-->
+    <string name="admin">Quản Trị Viên</string>
+    <string name="account_management">QUẢN LÝ TÀI KHOẢN</string>
+    <string name="vaccine_management">QUẢN LÝ VẮC XIN</string>
+    <string name="view_report">XEM BÁO CÁO</string>
+
+
+    <!-- Dashboard hoặc các phần khác -->
+    <string name="back">Quay lại</string>
+    <string name="logout">ĐĂNG XUẤT</string>
+    <string name="add_account">Thêm tài khoản</string>
+    <string name="add">Thêm</string>
+    <string name="update">Cập nhật</string>
+    <string name="delete">Xóa</string>
+    <string name="vaccine_list">Danh sách Vaccine</string>
+
+    <!--Vaccine name,...-->
+    <string name="vaccine_name">Tên vaccine</string>
+    <string name="lot_num">Số lô</string>
+    <string name="amount">Số lượng</string>
+    <string name="maker">Nhà sản xuất</string>
+    <string name="date">Ngày sản xuất</string>
+    <string name="ex_date">Hạn sử dụng</string>
+    <string name="descrip">Mô tả</string>
+
+    <string name="va_name">Nhập tên vaccine</string>
+    <string name="lot_nu">Nhập số lô</string>
+    <string name="amount_nu">Nhập số lượng</string>
+    <string name="da">dd/MM/yyyy</string>
+    <string name="e_d">Nhập hạn sử dụng</string>
+    <string name="ma">Nhập nhà sản xuất</string>
+    <string name="des">Mô tả thêm</string>
+
+    <!--Tieu de-->
+    <string name="vac_regis_history">Lịch sử đăng ký Vaccine</string>
+    <string name="vac_schedule">Lịch Tiêm Chủng</string>
+    <string name="created_camp">Chiến dịch đã tạo</string>
+    <string name="camp_name">Tên chiến dịch</string>
+    <string name="cli_das">Bảng điều khiển phòng khám</string>
+    <string name="citizen_das">Bảng điều khiển công dân</string>
+    <string name="va_camp">Chiến dịch Vaccine</string>
+    <string name="update_send">Cập nhật trạng thái/Gửi phản hồi</string>
+    <string name="cre_camp">Tạo chiến dịch</string>
+    <string name="u_status">Tình trạng của bạn</string>
+    <string name="response_content">Nội dung phản hồi (Tùy chọn)</string>
+    <string name="vaccinated">Đã đi tiêm</string>
+    <string name="not_yet">Chưa đi tiêm</string>
+    <string name="other">Gặp vấn đề/Khác</string>
+    <string name="more_details">Mô tả chi tiết hơn (nếu cần)</string>
+    <string name="view_cre_camp">Xem chiến dịch đã tạo</string>
+    <string name="check_in_citi">Check-in citizen</string>
+    <string name="vac_quan">Số lượng vaccine</string>
+    <string name="location">Địa điểm</string>
+    <string name="vac_description">Mô tả vaccine</string>
+    <string name="day">Ngày</string>
+    <string name="describe">Mô tả</string>
+    <string name="no_injection">Chưa có buổi tiêm nào</string>
+    <string name="date_locate">Ngày - Địa điểm</string>
+    <string name="status">Trạng thái</string>
+    <string name="time">Thời gian</string>
+    <string name="see_details">Xem chi tiết</string>
+    <string name="select_to_test">Chọn chiến dịch để check-in</string>
+    <string name="list_of_registered">Danh sách người dân đã đăng ký</string>
+    <string name="starting_camera">Đang khởi động camera để quét mã QR</string>
+    <string name="camp_report">Báo cáo chiến dịch</string>
+    <string name="no_report">Chưa có báo cáo</string>
+    <string name="chat_ai">Trò chuyện hỗ trợ (AI)</string>
+    <string name="response_c">Nội dung phản hồi...</string>
+    <string name="sup_c">Nhập tin nhắn...</string>
+    <string name="ai_chat">Chat với AI</string>
+    <string name="res_list">Danh sách phản hồi</string>
+    <string name="no_res_list">Chưa có phản hồi nào</string>
+
+    <!--Button-->
+    <string name="camp_manage">Quản lý chiến dịch</string>
+    <string name="check_qr">Quét mã QR</string>
+    <string name="va_history">Lịch sử Vaccine</string>
+    <string name="va_schedule">Lịch tiêm vaccine</string>
+    <string name="feedback">Phản hồi</string>
+    <string name="cancel">HỦY</string>
+    <string name="send">GỬI</string>
+    <string name="check_in_directly">Check-in trực tiếp</string>
+    <string name="check_in_qr">Check-in bằng mã QR</string>
+    <string name="share_photo">Chia sẻ ảnh</string>
+    <string name="share_content">Chia sẻ nội dung</string>
+    <string name="save_photo">Lưu ảnh</string>
+    <string name="close">Đóng</string>
+    <string name="enter_code">Nhập mã вручну</string>
+
+
+    <string-array name="language_list">
+        <item>Tiếng Việt</item>
+        <item>English</item>
+    </string-array>
+
+    <string-array name="language_codes">
+        <item>vi</item>
+        <item>en</item>
+    </string-array>
+</resources>

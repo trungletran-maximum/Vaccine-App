@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "193980546821",
+    "project_id": "vaccine-76885",
+    "storage_bucket": "vaccine-76885.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:193980546821:android:cb02deea8e1df61f5e416c",
+        "android_client_info": {
+          "package_name": "com.example.vaccineapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1u1RugtM7LjD0YmUxcKdoMFogoWIJR1I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

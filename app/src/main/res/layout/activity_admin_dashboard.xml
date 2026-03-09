@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient_blue">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:gravity="center_horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- 🔹 Tiêu đề -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:text="@string/admin"
+            android:textColor="#FFC107"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <!-- 🔹 Hàng đầu: 3 nút chức năng chính -->
+
+        <LinearLayout
+            android:layout_width="365dp"
+            android:layout_height="142dp"
+            android:layout_marginBottom="24dp"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:weightSum="3">
+
+            <!-- Nút Quản lý Account -->
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="160dp"
+                android:layout_margin="4dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <ImageView
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/logo_management" />
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnManageAccounts"
+                    android:text="@string/account_management"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/btn_gradient_purple"
+                    android:textColor="#FFFFFF"
+                    android:padding="12dp"
+                    android:textSize="16sp"
+                    android:elevation="6dp"
+                    android:layout_marginBottom="16dp" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="159dp"
+                android:layout_margin="4dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <ImageView
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:contentDescription="Quản lý vaccine"
+                    android:src="@drawable/ic_vaccine" />
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnManageVaccine"
+                    android:text="@string/vaccine_management"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/btn_gradient_green"
+                    android:textColor="#FFFFFF"
+                    android:padding="12dp"
+                    android:textSize="16sp"
+                    android:elevation="6dp"
+                    android:layout_marginBottom="16dp" />
+            </LinearLayout>
+
+            <!-- Nút Xem Báo cáo -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="161dp"
+                android:layout_margin="4dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <ImageView
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_report" />
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnViewReports"
+                    android:text="@string/view_report"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/btn_gradient_orange"
+                    android:textColor="#FFFFFF"
+                    android:padding="12dp"
+                    android:textSize="16sp"
+                    android:elevation="6dp"
+                    android:layout_marginBottom="16dp" />
+
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnLogout"
+            android:text="@string/logout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/btn_gradient_red"
+            android:textColor="#FFFFFF"
+            android:padding="12dp"
+            android:textSize="16sp"
+            android:elevation="6dp"
+            android:layout_marginBottom="16dp" />
+    </LinearLayout>
+</ScrollView>

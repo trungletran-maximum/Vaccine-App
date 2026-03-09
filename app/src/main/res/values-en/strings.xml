@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App name -->
+    <string name="app_name">VaccineApp</string>
+
+    <!-- Language selection UI -->
+    <string name="language_title">Choose Language</string>
+    <string name="lang_vietnamese">Vietnamese</string>
+    <string name="lang_english">English</string>
+
+    <!-- Common form strings -->
+    <string name="change_language">🌐 Language</string>
+    <string name="login_title">Login to VaccineApp</string>
+    <string name="username_hint">Username</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Login</string>
+    <string name="register_prompt">Do not have an account? Register</string>
+    <string name="logo_description">Health Camp Logo</string>
+
+    <!--Dang ky citizen-->
+    <string name="register">Register as Citizen</string>
+    <string name="login_name">Login name</string>
+    <string name="full_name">Full name</string>
+    <string name="enter">Enter</string>
+
+    <!--Admin-->
+    <string name="admin">ADMIN</string>
+    <string name="account_management">ACCOUNT MANAGEMENT</string>
+    <string name="vaccine_management">VACCINE MANAGEMENT</string>
+    <string name="view_report">VIEW REPORT</string>
+
+    <!-- Dashboard and others -->
+    <string name="back">Back</string>
+    <string name="logout">LOG OUT</string>
+    <string name="add_account">Add an account</string>
+    <string name="add">ADD</string>
+    <string name="update">UPDATE</string>
+    <string name="delete">DELETE</string>
+    <string name="vaccine_list">Vaccine List</string>
+
+    <!--Vaccine name,...-->
+    <string name="vaccine_name">Vaccine name</string>
+    <string name="lot_num">Lot number</string>
+    <string name="amount">Amount</string>
+    <string name="maker">Maker</string>
+    <string name="date">Production date</string>
+    <string name="ex_date">Expiry date</string>
+    <string name="descrip">Describe</string>
+
+    <string name="va_name">Enter the vaccine name</string>
+    <string name="lot_nu">Enter the lot</string>
+    <string name="amount_nu">Enter the amount</string>
+    <string name="da">dd/MM/yyyy</string>
+    <string name="e_d">Enter ex date</string>
+    <string name="ma">Enter maker</string>
+    <string name="des">DESCRIBE</string>
+
+    <!--Tieu de-->
+    <string name="vac_regis_history">Vaccine registration history</string>
+    <string name="vac_schedule">Vaccine Schedule</string>
+    <string name="created_camp">Created campaign</string>
+    <string name="camp_name">Campaign name</string>
+    <string name="cli_das">Clinic dashboard</string>
+    <string name="citizen_das">Citizen dashboard</string>
+    <string name="va_camp">Vaccine campaign</string>
+    <string name="update_send">Update status/Send feedback</string>
+    <string name="cre_camp">Create campaign</string>
+    <string name="u_status">Your status</string>
+    <string name="response_content">Response content (Optional)</string>
+    <string name="vaccinated">Got vaccinated</string>
+    <string name="not_yet">Have not been vaccinated yet</string>
+    <string name="other">Other</string>
+    <string name="more_details">More detailed description (if needed)</string>
+    <string name="view_cre_camp">View created campaign</string>
+    <string name="check_in_citi">Check-in citizen</string>
+    <string name="vac_quan">quantity of vaccine</string>
+    <string name="location">Location</string>
+    <string name="vac_description">Vaccine description</string>
+    <string name="day">Date</string>
+    <string name="describe">Mô tả</string>
+    <string name="no_injection">There have been no injections yet</string>
+    <string name="date_locate">Date - Location</string>
+    <string name="status">Trạng thái</string>
+    <string name="time">Thời gian</string>
+    <string name="see_details">View details</string>
+    <string name="select_to_test">Select a campaign to test</string>
+    <string name="list_of_registered">List of registered people</string>
+    <string name="starting_camera">Starting the camera to scan the QR code</string>
+    <string name="camp_report">Campaign report</string>
+    <string name="no_report">No report yet</string>
+    <string name="chat_ai">Support chat (AI)</string>
+    <string name="response_c">Response content...</string>
+    <string name="sup_c">Support chat...</string>
+    <string name="ai_chat">Chat with AI</string>
+    <string name="res_list">Response list</string>
+    <string name="no_res_list">There are no responses yet</string>
+
+    <!--Button-->
+    <string name="camp_manage">Campaign management</string>
+    <string name="check_qr">Check QR</string>
+    <string name="va_history">Vaccine history</string>
+    <string name="va_schedule">Vaccine schedule</string>
+    <string name="feedback">Feedback</string>
+    <string name="cancel">CANCEL</string>
+    <string name="send">SEND</string>
+    <string name="check_in_directly">Check-in directly</string>
+    <string name="check_in_qr">Check-in by QR code</string>
+    <string name="share_photo">Share photos</string>
+    <string name="share_content">Share content</string>
+    <string name="save_photo">Save photo</string>
+    <string name="close">Close</string>
+    <string name="enter_code">Enter вручну code</string>
+
+
+
+    <string-array name="language_list">
+        <item>Vietnamese</item>
+        <item>English</item>
+    </string-array>
+
+    <string-array name="language_codes">
+        <item>vi</item>
+        <item>en</item>
+    </string-array>
+</resources>

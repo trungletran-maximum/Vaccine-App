@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:padding="8dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <!-- STT -->
+    <TextView
+        android:id="@+id/tvSTT"
+        android:layout_width="40dp"
+        android:layout_height="wrap_content"
+        android:text="1"
+        android:textStyle="bold" />
+
+    <!-- Ten vaccine -->
+    <TextView
+        android:id="@+id/tvVaccineName"
+        android:layout_width="0dp"
+        android:layout_weight="2"
+        android:layout_height="wrap_content"
+        android:text="Vaccine A"
+        android:paddingStart="8dp"/>
+
+    <!-- So luong -->
+    <TextView
+        android:id="@+id/tvQuantity"
+        android:layout_width="60dp"
+        android:layout_height="wrap_content"
+        android:text="100" />
+</LinearLayout>

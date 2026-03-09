@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/bg_chat_gradient"
+    android:padding="12dp">
+
+    <!-- Thanh trên cùng -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@drawable/bg_toolbar_blur"
+        android:elevation="4dp"
+        android:paddingHorizontal="12dp"
+        android:layout_marginBottom="8dp"
+        android:clipToOutline="true"
+        android:backgroundTint="#FFFFFF">
+
+        <ImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@drawable/bg_button_round"
+            android:src="@drawable/ic_arrow_back"
+            app:tint="#333333"
+            android:contentDescription="Quay lại" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/ai_chat"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/mediumblue"
+            android:paddingStart="10dp" />
+    </LinearLayout>
+
+    <!-- Danh sách tin nhắn -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerChat"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:overScrollMode="never"
+        android:padding="8dp"
+        android:clipToPadding="false"
+        android:scrollbars="none"
+        android:layout_marginBottom="8dp"
+        android:background="@drawable/bg_chat_recycler" />
+
+    <!-- Khu gợi ý từ khóa -->
+    <LinearLayout
+        android:id="@+id/layoutSuggestions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone"
+        android:paddingTop="4dp" />
+
+    <!-- Ô nhập tin nhắn ở giữa -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@drawable/bg_message_input"
+        android:padding="8dp"
+        android:layout_marginVertical="12dp"
+        android:elevation="2dp">
+
+        <EditText
+            android:id="@+id/etMessage"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:hint="@string/sup_c"
+            android:textColor="#222222"
+            android:textSize="16sp"
+            android:padding="10dp"
+            android:background="@android:color/transparent" />
+
+        <ImageButton
+            android:id="@+id/btnSend"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:src="@drawable/ic_send_message"
+            android:background="@drawable/bg_button_send"
+            app:tint="#FFFFFF"
+            android:contentDescription="@string/ai_chat" />
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@drawable/bg_ten">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- NUT QUAY LAI -->
+        <Button
+            android:id="@+id/btnBack"
+            android:text="@string/back"
+            android:textStyle="bold"
+            android:textSize="20dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#1E88E5"
+            android:padding="12dp"/>
+
+        <!-- Tieu de chien dich -->
+        <TextView
+            android:id="@+id/txtCampaignName"
+            android:text="@string/camp_name"
+            android:textStyle="bold"
+            android:textSize="22sp"
+            android:textColor="#FFFF0000"
+            android:layout_marginBottom="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Ngay -->
+        <TextView
+            android:id="@+id/txtDate"
+            android:text="@string/date"
+            android:textColor="#424242"
+            android:layout_marginBottom="4dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Dia diem -->
+        <TextView
+            android:id="@+id/txtLocation"
+            android:text="@string/location"
+            android:textColor="#424242"
+            android:layout_marginBottom="4dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Mo ta -->
+        <TextView
+            android:id="@+id/txtDescription"
+            android:text="@string/describe"
+            android:textColor="#424242"
+            android:layout_marginBottom="24dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Nut Check-in truc tiep -->
+        <Button
+            android:id="@+id/btnCheckInDirect"
+            android:text="@string/check_in_directly"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#43A047"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:padding="14dp"
+            android:textSize="16sp"/>
+
+        <!-- Nut Check-in bang QR -->
+        <Button
+            android:id="@+id/btnCheckInQR"
+            android:text="@string/check_in_qr"
+            android:textStyle="bold"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#1E88E5"
+            android:padding="14dp"
+            android:textSize="16sp"/>
+    </LinearLayout>
+</ScrollView>

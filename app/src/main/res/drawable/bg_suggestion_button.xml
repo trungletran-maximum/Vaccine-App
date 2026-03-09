@@ -1,0 +1,34 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Khi nhấn -->
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#FF7E5F"
+                android:endColor="#FEB47B"
+                android:angle="90" />
+            <corners android:radius="18dp" />
+            <padding
+                android:left="18dp"
+                android:top="10dp"
+                android:right="18dp"
+                android:bottom="10dp" />
+        </shape>
+    </item>
+
+    <!-- Bình thường -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#FF9A9E"
+                android:endColor="#FAD0C4"
+                android:angle="90" />
+            <corners android:radius="18dp" />
+            <padding
+                android:left="18dp"
+                android:top="10dp"
+                android:right="18dp"
+                android:bottom="10dp" />
+            <stroke android:width="1dp" android:color="#FFFFFF" />
+        </shape>
+    </item>
+</selector>

@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Layout cho Clinic tạo chiến dịch -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@drawable/bg_cl">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Nút Back -->
+        <Button
+            android:id="@+id/btnBack"
+            android:text="@string/back"
+            android:textStyle="bold"
+            android:textSize="26sp"
+            android:textColor="@android:color/white"
+            android:backgroundTint="@color/xanh"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:paddingLeft="16dp"
+            android:paddingRight="16dp"/>
+
+        <!-- Tiêu đề chiến dịch -->
+        <EditText
+            android:id="@+id/edtTitle"
+            android:hint="@string/camp_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:padding="12dp"
+            android:background="@android:drawable/edit_text"
+            android:textSize="16sp"/>
+
+        <!-- Ngày chiến dịch (chỉ chọn, không gõ) -->
+        <EditText
+            android:id="@+id/edtDate"
+            android:hint="dd/MM/yyyy"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:padding="12dp"
+            android:background="@android:drawable/edit_text"
+            android:textSize="16sp"
+            android:focusable="false"
+            android:clickable="true"/>
+
+        <!-- Địa điểm -->
+        <EditText
+            android:id="@+id/edtLocation"
+            android:hint="@string/location"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:padding="12dp"
+            android:background="@android:drawable/edit_text"
+            android:textSize="16sp"/>
+
+        <!-- Spinner chọn vaccine -->
+        <Spinner
+            android:id="@+id/spVaccine"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:padding="6dp"/>
+
+        <!-- Số lượng vaccine -->
+        <EditText
+            android:id="@+id/edtQuantity"
+            android:hint="@string/vac_quan"
+            android:inputType="number"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:padding="12dp"
+            android:background="@android:drawable/edit_text"
+            android:textSize="16sp"/>
+
+        <!-- Mô tả chiến dịch -->
+        <EditText
+            android:id="@+id/edtDescription"
+            android:hint="@string/vac_description"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:padding="12dp"
+            android:background="@android:drawable/edit_text"
+            android:textSize="16sp"
+            android:inputType="textMultiLine"
+            android:minLines="3"/>
+
+        <!-- Nút tạo chiến dịch -->
+        <Button
+            android:id="@+id/btnCreateCampaign"
+            android:text="@string/cre_camp"
+            android:textColor="@android:color/white"
+            android:backgroundTint="@android:color/holo_green_dark"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="14dp"
+            android:textSize="16sp"/>
+    </LinearLayout>
+</ScrollView>
